@@ -1,0 +1,5 @@
+.venv/
+session*/
+db/
+__pycache__/
+dataanalysis/Data/
